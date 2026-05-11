@@ -1,0 +1,7 @@
+{
+  "admin": {
+    "username": "admin",
+    "password": "Admin@123"
+  },
+  "defaultUserPassword": "User@12345"
+}
